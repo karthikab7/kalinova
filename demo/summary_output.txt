@@ -1,0 +1,13 @@
+line,tested,pass,fail,pass_rate
+A,5,5,0,100%
+B,4,2,1,50%
+C,3,2,1,67%
+
+7 checks flagged:
+ - row 5: result 'pass' normalised to PASS
+ - row 5: unit U1003 appears 2 times
+ - row 6: tester missing
+ - row 8: date '01/12/2026' not in YYYY-MM-DD
+ - row 9: result 'FAIL ' normalised to FAIL
+ - row 10: unit U1003 appears 2 times
+ - row 12: result missing or invalid

@@ -1,5 +1,2 @@
 User-agent: *
 Allow: /
-
-# Replace the domain below once deployed.
-Sitemap: https://kalinova.com/sitemap.xml
