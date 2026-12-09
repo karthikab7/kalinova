@@ -25,7 +25,7 @@
       <ul class="nav-links">
         <li><a href="#pilot">Pilot</a></li>
         <li><a href="#example">Example</a></li>
-        <li><a href="#astronomy-toolkit">Astronomy</a></li>
+        <li class="astronomy-nav"><a href="#astronomy-toolkit">Astronomy</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#founder">Team</a></li>
         <li><a class="btn btn-sm" href="#contact">Contact</a></li>
@@ -111,25 +111,19 @@
 
     <section id="astronomy-toolkit" aria-labelledby="astronomy-toolkit-h">
       <div class="wrap">
-        <p class="eyebrow">Research software · v0.2.0</p>
-        <h2 id="astronomy-toolkit-h">Astronomy tools your group can try locally</h2>
-        <p class="lead">Inspect an existing table, review rejected records, and preserve the exact samples behind a plot. Two working tools, with synthetic examples and documented methods.</p>
-        <div class="astronomy-tools">
-          <article class="astronomy-tool">
-            <h3>X-ray Light Curve Explorer</h3>
-            <img src="assets/astronomy/lightcurve-preview.png" alt="Synthetic light curve with uncertainty bars and an inclusive 2000 to 4000 second selection" width="1440" height="1650" loading="lazy">
-            <p>Validate time, rate and uncertainty columns, select an interval, and export its exact records with units, counts, input hash and a full validation audit.</p>
-          </article>
-          <article class="astronomy-tool">
-            <h3>Optical Spectrum Explorer</h3>
-            <img src="assets/astronomy/optical-preview.png" alt="Synthetic optical Gaussian spectrum with a declared continuum and a 5000 Angstrom centroid" width="1440" height="1650" loading="lazy">
-            <p>Inspect wavelength and flux samples, export a window, and review a constant-continuum emission-line centroid with explicit assumptions and reliability warnings.</p>
-          </article>
+        <p class="eyebrow">Research software · v0.3.0</p>
+        <h2 id="astronomy-toolkit-h">Try the astronomy workbench in your browser</h2>
+        <p class="lead">Open a synthetic FITS image, inspect pixels and sky coordinates, and export a circle or box with its raw pixel statistics. No account or installation; local files stay in your browser.</p>
+        <div class="astronomy-feature">
+          <a href="https://karthikab7.github.io/kalinova-astronomy-toolkit/image.html"><img src="assets/astronomy/image-preview.png" alt="Synthetic optical image with a circle region in the browser FITS workspace" width="1000" height="650" loading="lazy"></a>
+          <div><h3>FITS Image Viewer</h3><p>Image HDUs, pan and zoom, display stretches, supported TAN-WCS readout and reproducible region summaries. Examples are synthetic, not observations.</p><p><a class="btn" href="https://karthikab7.github.io/kalinova-astronomy-toolkit/image.html">Try an example</a></p><p class="small">Raw pixel summaries, not calibrated photometry or source detection.</p></div>
         </div>
-        <p class="muted small">Screenshots are previews using synthetic data. The apps run in a local Python server; no hosted interactive demo is currently provided. No automated fitting or variability inference.</p>
-        <p><a class="btn" href="https://github.com/karthikab7/kalinova-astronomy-toolkit">Code, examples and two-minute walkthroughs</a> <a href="https://github.com/karthikab7/kalinova-astronomy-toolkit/blob/main/docs/methods.md">Formats and methods</a></p>
-        <p>Could your group use clearer input checks or reproducible plot selections? A first pilot can adapt one agreed table format and validate exports against your group's reference workflow.</p>
-        <p><a href="#contact">Discuss an astronomy software pilot</a></p>
+        <div class="astronomy-tools">
+          <article class="astronomy-tool"><h3>Light Curve Explorer</h3><p>Inspect an existing CSV time series and export its selected records with an audit. Runs in local Python; variability analysis is planned.</p><a href="https://karthikab7.github.io/kalinova-astronomy-toolkit/#local-tools">Local launch instructions</a></article>
+          <article class="astronomy-tool"><h3>Optical Spectrum Explorer</h3><p>Inspect an existing CSV spectrum and a constant-continuum centroid. Runs in local Python; new-spectrum extraction is separate.</p><a href="https://karthikab7.github.io/kalinova-astronomy-toolkit/#local-tools">Local launch instructions</a></article>
+        </div>
+        <p><a href="https://karthikab7.github.io/kalinova-astronomy-toolkit/">Workbench and support matrix</a> · <a href="https://github.com/karthikab7/kalinova-astronomy-toolkit">Code and examples</a> · <a href="https://github.com/karthikab7/kalinova-astronomy-toolkit/blob/main/docs/image-viewer.md">Formats and validation</a></p>
+        <p>Could your group use clearer image checks or reproducible review exports? A first pilot can validate one agreed image product against your reference viewer and deliver documented region summaries.</p><a href="#contact">Discuss an astronomy software pilot</a>
       </div>
     </section>
 
