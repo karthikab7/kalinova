@@ -1,14 +1,26 @@
 {
   "name": "Kalinova",
   "short_name": "Kalinova",
-  "description": "Software and R&D in the natural sciences; report automation for operations and engineering teams.",
+  "description": "Report automation, dashboards, business websites and scientific R&D software. Bengaluru and remote.",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#F7F7F4",
+  "background_color": "#ffffff",
   "theme_color": "#1F2A5A",
   "icons": [
-    { "src": "assets/favicon-32.png", "sizes": "32x32", "type": "image/png" },
-    { "src": "assets/apple-touch-icon-180.png", "sizes": "180x180", "type": "image/png" },
-    { "src": "assets/kalinova-icon-tile-512.png", "sizes": "512x512", "type": "image/png" }
+    {
+      "src": "assets/favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/apple-touch-icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/kalinova-icon-tile-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
   ]
 }

@@ -1,190 +1,41 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kalinova Pvt Ltd — Report automation, Bengaluru</title>
-  <meta name="description" content="Kalinova Pvt Ltd, Bengaluru: software and R&amp;D in the natural sciences. Kalinova automates a recurring Excel, Google Sheets or CSV report, adds checks for missing or inconsistent entries, and produces a repeatable summary. Paid pilot: one report, one input format, one output.">
-  <link rel="canonical" href="https://karthikab7.github.io/kalinova/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Kalinova — Automate the reports your team builds every week">
-  <meta property="og:description" content="One recurring report, one agreed input format, one agreed output with data checks. Bengaluru.">
-  <meta property="og:image" content="https://karthikab7.github.io/kalinova/assets/og-image.png">
-  <meta property="og:url" content="https://karthikab7.github.io/kalinova/">
-  <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
-  <link rel="alternate icon" href="assets/favicon.ico" sizes="any">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon-180.png">
-  <link rel="manifest" href="site.webmanifest">
-  <link rel="stylesheet" href="css/styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kalinova — Report automation, dashboards & software · Bengaluru</title>
+<meta name="description" content="Kalinova builds checked reports, decision-ready dashboards, business websites and scientific software. Bengaluru and remote. Start with one defined workflow and a paid pilot.">
+<link rel="canonical" href="https://karthikab7.github.io/kalinova/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Kalinova Private Limited"><meta property="og:title" content="Your recurring report. Checked, repeatable, ready to use."><meta property="og:description" content="Report automation, dashboards, business websites and scientific software. One defined workflow. A clear first deliverable. Discuss a paid pilot with Kalinova."><meta property="og:url" content="https://karthikab7.github.io/kalinova/"><meta property="og:image" content="https://karthikab7.github.io/kalinova/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Kalinova — reports, dashboards, websites and scientific software; discuss a paid pilot."><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/apple-touch-icon-180.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#1F2A5A">
+<link rel="stylesheet" href="css/styles.css"><script defer src="js/main.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="nav" aria-label="Primary">
-      <a class="brand" href="#top" aria-label="Kalinova home"><img src="assets/kalinova-horizontal.svg" alt="Kalinova" width="168" height="40"></a>
-      <ul class="nav-links">
-        <li><a href="#pilot">Pilot</a></li>
-        <li><a href="#example">Example</a></li>
-        <li class="astronomy-nav"><a href="#astronomy-toolkit">Astronomy</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#founder">Team</a></li>
-        <li><a class="btn btn-sm" href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main id="main">
-    <section class="hero" id="top">
-      <div class="wrap">
-        <p class="eyebrow">Kalinova Pvt Ltd · Software and R&amp;D · Bengaluru</p>
-        <h1>Automate the reports your team builds every week.</h1>
-        <p class="lead">If someone on your team copies rows from Excel, Google Sheets or CSV exports into the same summary every week, we can turn that into a repeatable step. It checks for missing or inconsistent entries before anyone reads the numbers.</p>
-        <p><a class="btn" href="#contact">Discuss a paid pilot</a></p>
-      </div>
-    </section>
-
-    <section id="pilot">
-      <div class="wrap">
-        <h2>The paid pilot</h2>
-        <p class="lead">A small, fixed-scope project, so you can judge the result before committing to anything larger.</p>
-        <ol class="steps">
-          <li><strong>One recurring report.</strong> The weekly or monthly sheet your team prepares by hand today.</li>
-          <li><strong>One agreed input format.</strong> The Excel, Google Sheets or CSV export you already produce, unchanged.</li>
-          <li><strong>One agreed output, with data checks.</strong> The summary you need, plus a list of missing, duplicated or inconsistent entries.</li>
-        </ol>
-        <p>Before work starts we agree on an acceptance check: run last week's real input and compare the result with the report your team made by hand. The fee is fixed once the scope is clear. You keep the script and a one-page note on how to run it.</p>
-      </div>
-    </section>
-
-    <section id="example">
-      <div class="wrap">
-        <h2>Before and after</h2>
-        <p class="muted">Synthetic data, made up for this example.</p>
-        <div class="ba">
-          <figure>
-            <figcaption><strong>Before:</strong> a week of test-bench entries typed in by hand</figcaption>
-            <div class="table-scroll">
-            <table>
-              <thead><tr><th>date</th><th>line</th><th>unit_id</th><th>result</th><th>tester</th></tr></thead>
-              <tbody>
-                <tr><td>2026-11-30</td><td>A</td><td>U1001</td><td>PASS</td><td>RK</td></tr>
-                <tr><td>2026-11-30</td><td>A</td><td>U1002</td><td>PASS</td><td>RK</td></tr>
-                <tr><td>2026-11-30</td><td>B</td><td>U2001</td><td>FAIL</td><td>MS</td></tr>
-                <tr><td>2026-12-01</td><td>A</td><td class="bad">U1003</td><td class="bad">pass</td><td>RK</td></tr>
-                <tr><td>2026-12-01</td><td>B</td><td>U2002</td><td>PASS</td><td class="bad">&nbsp;</td></tr>
-                <tr><td>2026-12-01</td><td>B</td><td>U2003</td><td>PASS</td><td>MS</td></tr>
-                <tr><td class="bad">01/12/2026</td><td>C</td><td>U3001</td><td>PASS</td><td>AN</td></tr>
-                <tr><td>2026-12-02</td><td>C</td><td>U3002</td><td class="bad">FAIL␣</td><td>AN</td></tr>
-                <tr><td>2026-12-02</td><td>A</td><td class="bad">U1003</td><td>PASS</td><td>RK</td></tr>
-                <tr><td>2026-12-03</td><td>C</td><td>U3003</td><td>PASS</td><td>AN</td></tr>
-                <tr><td>2026-12-03</td><td>B</td><td>U2004</td><td class="bad">&nbsp;</td><td>MS</td></tr>
-                <tr><td>2026-12-04</td><td>A</td><td>U1004</td><td>PASS</td><td>RK</td></tr>
-              </tbody>
-            </table>
-            </div>
-          </figure>
-          <figure>
-            <figcaption><strong>After:</strong> the same file, summarised and checked in one step</figcaption>
-            <div class="table-scroll">
-            <table>
-              <thead><tr><th>line</th><th>tested</th><th>pass</th><th>fail</th><th>pass rate</th></tr></thead>
-              <tbody>
-                <tr><td>A</td><td>5</td><td>5</td><td>0</td><td>100%</td></tr>
-                <tr><td>B</td><td>4</td><td>2</td><td>1</td><td>50%</td></tr>
-                <tr><td>C</td><td>3</td><td>2</td><td>1</td><td>67%</td></tr>
-              </tbody>
-            </table>
-            </div>
-            <p class="flags-title"><strong>7 checks flagged for review</strong></p>
-            <ul class="flags">
-              <li>Unit U1003 entered twice (rows 5 and 10)</li>
-              <li>Row 6: tester missing</li>
-              <li>Row 8: date 01/12/2026 not in the agreed format</li>
-              <li>Row 12: result missing</li>
-              <li>Rows 5 and 9: “pass” and “FAIL ” normalised to PASS / FAIL</li>
-            </ul>
-          </figure>
-        </div>
-        <p class="muted small">Download the <a href="demo/weekly_test_log.csv">synthetic input</a>, the <a href="demo/make_report.py">script</a> (Python, standard library only) and its <a href="demo/summary_output.txt">output</a>.</p>
-      </div>
-    </section>
-
-    <section id="astronomy-toolkit" aria-labelledby="astronomy-toolkit-h">
-      <div class="wrap">
-        <p class="eyebrow">Research software · v0.3.0</p>
-        <h2 id="astronomy-toolkit-h">Try the astronomy workbench in your browser</h2>
-        <p class="lead">Open a synthetic FITS image, inspect pixels and sky coordinates, and export a circle or box with its raw pixel statistics. No account or installation; local files stay in your browser.</p>
-        <div class="astronomy-feature">
-          <a href="https://karthikab7.github.io/kalinova-astronomy-toolkit/image.html"><img src="assets/astronomy/image-preview.png" alt="Synthetic optical image with a circle region in the browser FITS workspace" width="1000" height="650" loading="lazy"></a>
-          <div><h3>FITS Image Viewer</h3><p>Image HDUs, pan and zoom, display stretches, supported TAN-WCS readout and reproducible region summaries. Examples are synthetic, not observations.</p><p><a class="btn" href="https://karthikab7.github.io/kalinova-astronomy-toolkit/image.html">Try an example</a></p><p class="small">Raw pixel summaries, not calibrated photometry or source detection.</p></div>
-        </div>
-        <div class="astronomy-tools">
-          <article class="astronomy-tool"><h3>Light Curve Explorer</h3><p>Inspect an existing CSV time series and export its selected records with an audit. Runs in local Python; variability analysis is planned.</p><a href="https://karthikab7.github.io/kalinova-astronomy-toolkit/#local-tools">Local launch instructions</a></article>
-          <article class="astronomy-tool"><h3>Optical Spectrum Explorer</h3><p>Inspect an existing CSV spectrum and a constant-continuum centroid. Runs in local Python; new-spectrum extraction is separate.</p><a href="https://karthikab7.github.io/kalinova-astronomy-toolkit/#local-tools">Local launch instructions</a></article>
-        </div>
-        <p><a href="https://karthikab7.github.io/kalinova-astronomy-toolkit/">Workbench and support matrix</a> · <a href="https://github.com/karthikab7/kalinova-astronomy-toolkit">Code and examples</a> · <a href="https://github.com/karthikab7/kalinova-astronomy-toolkit/blob/main/docs/image-viewer.md">Formats and validation</a></p>
-        <p>Could your group use clearer image checks or reproducible review exports? A first pilot can validate one agreed image product against your reference viewer and deliver documented region summaries.</p><a href="#contact">Discuss an astronomy software pilot</a>
-      </div>
-    </section>
-
-    <section id="websites">
-      <div class="wrap">
-        <h2>Small business websites</h2>
-        <p>We also build simple, fast websites:</p>
-        <ul class="cols">
-          <li><strong>Landing pages</strong> for a single offer or event.</li>
-          <li><strong>Service pages</strong> that explain what you do and who it is for.</li>
-          <li><strong>Enquiry flows</strong> that send each enquiry to the right person.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="about">
-      <div class="wrap narrow">
-        <h2>About Kalinova</h2>
-        <p>Kalinova Private Limited is a Bengaluru software company working in software development and in research and development in the natural sciences: scientific computing, reproducible data-analysis pipelines and open research tools, starting with astronomy.</p>
-        <p>The report-automation pilot brings the same habits to business spreadsheets. Every number in the summary traces back to a row in the input, and every run repeats the same checks.</p>
-      </div>
-    </section>
-
-    <section id="founder">
-      <div class="wrap narrow">
-        <h2>Team</h2>
-        <p><strong>K. Balasubramaniam</strong>, Founder &amp; Director. Kalinova is a startup building software and R&amp;D tools for the natural sciences. PhD in astrophysics from Jagiellonian University, Kraków (2021). His research has involved building and checking automated pipelines for X-ray telescope data, where every number in a result must trace back to the input. He has also worked in education operations and in electronics testing, two settings that run on recurring spreadsheet reports.</p>
-        <p><strong>Gautham K</strong> — Co-director. Fifth-year MBBS student at Bangalore Medical College and Research Institute (BMCRI).</p>
-        <h3>Research record (K. Balasubramaniam)</h3>
-        <p class="small">Peer-reviewed (9). Full list via <a href="https://orcid.org/0000-0003-0095-9302">ORCID 0000-0003-0095-9302</a> and <a href="https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0003-0095-9302">NASA ADS</a>.</p>
-        <ul class="small pubs">
-          <li>Bronzini, …, Balasubramaniam, K., et al. 2024, A&amp;A, 684, A65</li>
-          <li>Balasubramaniam, K., et al. 2021, ApJ, 922, 84</li>
-          <li>Thimmappa, R., …, Balasubramaniam, K., et al. 2021, ApJ, 921, 44</li>
-          <li>Balasubramaniam, K., et al. 2020, ApJ, 905, 148</li>
-          <li>Thimmappa, R., …, Balasubramaniam, K., et al. 2020, ApJ, 903, 109</li>
-          <li>Bhatta, G., Stawarz, Ł., Markowitz, A., Balasubramaniam, K., et al. 2018, ApJ, 866, 132</li>
-          <li>Deshmukh, Parihar, Balasubramaniam, K., et al. 2017, Journal of Astronomical Instrumentation, 6</li>
-          <li>Balasubramaniam, K., et al. 2019, Proc. IAU Symp. 342, 222</li>
-          <li>Thimmappa, R., …, Balasubramaniam, K., et al. 2019, Proc. IAU Symp. 342, 224</li>
-        </ul>
-        <p class="small">Preprints (not yet accepted): <a href="https://arxiv.org/abs/2610.23081">arXiv:2610.23081</a> (reliability of automated X-ray reflection spins, 41 AGN with XMM-Newton and NuSTAR; submitted) · <a href="https://arxiv.org/abs/2610.22168">arXiv:2610.22168</a> (X-ray point sources towards the giant radio lobes of Centaurus A; under review at A&amp;A).</p>
-        <p class="small">Patents: K. Balasubramaniam is the assignee (rights-holder), not an inventor, of <a href="https://patents.google.com/patent/US11668926B2">US 11,668,926 B2</a> (granted; inventor W.-Y. Pao) and related Taiwanese filings TW109125878 and TW110124889. These are held personally and are outside Kalinova's services.</p>
-        <p class="small">K. Balasubramaniam: <a href="https://www.linkedin.com/in/kab2421/">LinkedIn</a> · <a href="https://github.com/karthikab7">GitHub</a> · <a href="https://karthikab7.github.io/">Personal site</a></p>
-      </div>
-    </section>
-
-    <section id="contact" class="contact">
-      <div class="wrap narrow">
-        <h2>Discuss a paid pilot</h2>
-        <p>Tell us which report your team rebuilds by hand and roughly how often. A 15-minute call is enough to say whether it fits a pilot.</p>
-        <p><a class="btn" href="https://www.linkedin.com/in/kab2421/">Discuss a paid pilot</a></p>
-        <p class="small muted">Opens K. Balasubramaniam's LinkedIn profile. Send a message there. Company page: <a href="https://www.linkedin.com/company/kalinova-pvt-ltd/">Kalinova Pvt Ltd on LinkedIn</a>.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>Kalinova Private Limited · Bengaluru 560054, Karnataka, India · CIN U62011KA2026PTC229894</p>
-    </div>
-  </footer>
-</body>
-</html>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="nav wrap" aria-label="Primary"><a class="brand" href="./" aria-label="Kalinova home"><img src="assets/kalinova-horizontal.svg" width="168" height="40" alt="Kalinova"></a><button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button><ul id="nav-links" class="nav-links"><li><a href="#services">Services</a></li><li><a href="#example">Working demo</a></li><li><a href="#websites">Websites</a></li><li><a href="#research">R&amp;D</a></li><li><a href="#contact" class="button small">Discuss a paid pilot</a></li></ul></nav></header>
+<main id="main">
+<section class="hero" id="top"><div class="wrap hero-grid"><div><p class="eyebrow">Bengaluru + remote · software &amp; scientific R&amp;D</p><h1>Reports and dashboards built around your work.</h1><p class="lead">For teams copying rows, reconciling spreadsheets or rebuilding the same view every week. Kalinova turns one defined workflow into useful software—with checks you can inspect.</p><div class="actions"><a class="button" href="#contact">Discuss a paid pilot</a><a class="button secondary" href="#example">Explore the working demo</a></div><p class="hero-note">Start with one input, one output and an agreed acceptance check.</p></div><a class="hero-preview" href="#example" aria-label="Explore the synthetic report and dashboard example"><div class="preview-heading"><span class="live-dot" aria-hidden="true"></span> From weekly CSV to a checked view <span class="pill">Synthetic demo</span></div><img src="assets/report-dashboard.png" width="1100" height="740" alt="Actual synthetic dashboard with line filter, completed-record pass rate and row-level checks"><div class="preview-footer">Filter by line. Trace each number back to its source.</div></a></div></section>
+<div class="service-strip wrap" aria-label="Kalinova services"><span>Report automation</span><span>Dashboards</span><span>Business websites</span><span>Scientific software</span></div>
+<section id="services" class="section"><div class="wrap"><div class="section-heading"><p class="eyebrow">What you can hire us to build</p><h2>A useful first version, with a clear boundary.</h2><p class="section-intro">Bring a recurring task or a specific decision. We’ll agree what goes in, what comes out and how to check that it works.</p></div><div class="service-grid">
+<article class="service-card"><p class="service-label">Operations &amp; reporting</p><h3>Report automation</h3><p>When your team copies data from Excel, Google Sheets or CSV into the same report by hand.</p><dl><dt>First deliverable</dt><dd>One recurring report, one agreed input format and a list of validation checks.</dd><dt>You receive</dt><dd>The report, an exception log, a repeatable script and instructions your team can follow.</dd></dl><a href="#example">See the before-and-after example</a></article>
+<article class="service-card"><p class="service-label">A shared view for decisions</p><h3>Dashboards</h3><p>When people need the same figures, but each person is maintaining a different spreadsheet.</p><dl><dt>First deliverable</dt><dd>One decision-ready view from a defined source, with agreed metrics and filters.</dd><dt>You receive</dt><dd>A dashboard, metric definitions and a way to reconcile every figure with the input.</dd></dl><a href="#dashboard">Try the line filter</a></article>
+<article class="service-card"><p class="service-label">A clear next step for buyers</p><h3>Business websites</h3><p>When a visitor can’t quickly understand your service or find the right way to enquire.</p><dl><dt>First deliverable</dt><dd>A landing page, service page or small business site built around one quote, booking or enquiry path.</dd><dt>You receive</dt><dd>A responsive site, editable content, source files and a tested route to your chosen contact method.</dd></dl><a href="#websites">Scope a website pilot</a></article>
+<article class="service-card"><p class="service-label">Labs, universities &amp; R&amp;D teams</p><h3>Scientific software</h3><p>When data review or analysis depends on manual steps that are hard to trace or repeat.</p><dl><dt>First deliverable</dt><dd>One documented data format or workflow, a working prototype and a reference check.</dd><dt>You receive</dt><dd>Inspectable code, reusable examples, reproducible exports and validation evidence.</dd></dl><a href="astronomy.html">Explore the astronomy workbench</a></article>
+</div></div></section>
+<section id="example" class="section section-tint"><div class="wrap"><div class="section-heading"><p class="eyebrow">One dataset. Two useful deliverables.</p><h2>A report you can reproduce.<br>A dashboard you can question.</h2><p class="section-intro">This example uses a fictional electronics test log. It demonstrates a checked CSV report and a filtered view of the same records—not a client result or a live factory feed.</p></div>
+<div class="demo-board" id="dashboard"><div class="demo-toolbar"><div><span class="pill">Synthetic data</span><h3>Weekly test-log review</h3><p>Source: <a href="demo/weekly_test_log.csv">weekly_test_log.csv</a> · 30 Nov–4 Dec 2026</p></div><label for="line-filter">Production line<select id="line-filter" disabled><option value="ALL">All lines</option><option value="A">Line A</option><option value="B">Line B</option><option value="C">Line C</option></select></label></div>
+<div class="metrics" id="metrics" aria-live="polite"><!-- METRICS_START --><div class="metric"><dl><dt>Input records</dt><dd>12</dd></dl></div><div class="metric"><dl><dt>Completed PASS / FAIL</dt><dd>11</dd></dl></div><div class="metric"><dl><dt>Completed-record pass rate</dt><dd>81.8%</dd></dl></div><div class="metric"><dl><dt>Row-level audit entries</dt><dd>7</dd></dl></div><!-- METRICS_END --></div>
+<p id="view-context" class="small muted">All input records retained. Metrics count records, not unique products.</p>
+<div class="demo-split"><div><h4>Record mix by line</h4><div class="legend"><span><i class="pass-dot"></i>PASS</span><span><i class="fail-dot"></i>FAIL</span><span><i class="missing-dot"></i>Missing / invalid</span></div><div id="mix-chart" aria-label="Record counts by line"><!-- CHART_START --><div class="mix-row"><span>Line A</span><div><div class="mix-bar" aria-hidden="true"><span class="bar-pass" style="width:100.000000%"></span><span class="bar-fail" style="width:0.000000%"></span><span class="bar-unresolved" style="width:0.000000%"></span></div><span class="mix-text">5 pass · 0 fail · 0 missing/invalid</span></div><span>5 rows</span></div><div class="mix-row"><span>Line B</span><div><div class="mix-bar" aria-hidden="true"><span class="bar-pass" style="width:50.000000%"></span><span class="bar-fail" style="width:25.000000%"></span><span class="bar-unresolved" style="width:25.000000%"></span></div><span class="mix-text">2 pass · 1 fail · 1 missing/invalid</span></div><span>4 rows</span></div><div class="mix-row"><span>Line C</span><div><div class="mix-bar" aria-hidden="true"><span class="bar-pass" style="width:66.666667%"></span><span class="bar-fail" style="width:33.333333%"></span><span class="bar-unresolved" style="width:0.000000%"></span></div><span class="mix-text">2 pass · 1 fail · 0 missing/invalid</span></div><span>3 rows</span></div><!-- CHART_END --></div></div><div class="definition"><h4>What does “pass rate” mean?</h4><p><strong>PASS ÷ (PASS + FAIL).</strong> Only records with a valid result enter the denominator.</p><p>Missing results stay visible. Duplicate IDs are flagged and retained; we do not guess which test record to remove.</p><p class="small">This is a completed-record rate, not a deduplicated unit yield. Dates and tester fields do not silently remove results from the calculation.</p></div></div>
+<div class="demo-subhead"><h4>After: a checked report</h4><span id="filter-label" class="small muted">All lines</span></div><div class="table-scroll" tabindex="0" role="region" aria-label="Checked report table"><table id="summary-table"><caption>Pass rate uses completed PASS/FAIL records.</caption><thead><tr><th scope="col">Line</th><th scope="col">Records</th><th scope="col">Completed</th><th scope="col">PASS</th><th scope="col">FAIL</th><th scope="col">Missing / invalid</th><th scope="col">Pass rate</th></tr></thead><tbody><!-- SUMMARY_START --><tr><td>A</td><td>5</td><td>5</td><td>5</td><td>0</td><td>0</td><td>100.0%</td></tr><tr><td>B</td><td>4</td><td>3</td><td>2</td><td>1</td><td>1</td><td>66.7%</td></tr><tr><td>C</td><td>3</td><td>3</td><td>2</td><td>1</td><td>0</td><td>66.7%</td></tr><!-- SUMMARY_END --></tbody></table></div>
+<div class="demo-subhead"><h4>Checks that travel with the report</h4><p id="issue-count" class="small muted"><!-- ISSUE_COUNT_START -->7 audit entries across 6 records<!-- ISSUE_COUNT_END --></p></div><ul class="audit-list" id="audit-list"><!-- AUDIT_START --><li><a href="#source-row-5">Row 5</a> · Result &#x27;pass&#x27; normalised to PASS.</li><li><a href="#source-row-5">Row 5</a> · Unit U1003 appears 2 times; this record is retained for review.</li><li><a href="#source-row-6">Row 6</a> · Tester is missing.</li><li><a href="#source-row-8">Row 8</a> · Date is not a valid YYYY-MM-DD calendar date.</li><li><a href="#source-row-9">Row 9</a> · Result &#x27;FAIL &#x27; normalised to FAIL.</li><li><a href="#source-row-10">Row 10</a> · Unit U1003 appears 2 times; this record is retained for review.</li><li><a href="#source-row-12">Row 12</a> · Result is missing or invalid; excluded from completed-record denominator.</li><!-- AUDIT_END --></ul>
+<div class="demo-actions"><button class="button small" id="download-view" disabled>Download this view · JSON</button><a href="demo/summary_output.txt">Generated text report</a><a href="demo/make_report.py">Python script</a></div><p id="demo-status" class="small muted" role="status">Full static report shown. The filter becomes available when the generated report loads.</p>
+</div>
+<details class="source-details"><summary>Before: inspect the 12 original input records</summary><p class="small">CSV record numbers include the header as row 1. “␣” makes trailing whitespace visible; “—” marks a missing value. Download the CSV for the exact bytes.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Original synthetic input table"><table id="source-table"><caption>Original synthetic input; nothing has been dropped or deduplicated.</caption><thead><tr><th scope="col">Row</th><th scope="col">Date</th><th scope="col">Line</th><th scope="col">Unit ID</th><th scope="col">Raw result</th><th scope="col">Tester</th><th scope="col">Audit entries</th></tr></thead><tbody><!-- SOURCE_START --><tr id="source-row-2"><td>2</td><td>2026-11-30</td><td>A</td><td>U1001</td><td>PASS</td><td>RK</td><td>0</td></tr><tr id="source-row-3"><td>3</td><td>2026-11-30</td><td>A</td><td>U1002</td><td>PASS</td><td>RK</td><td>0</td></tr><tr id="source-row-4"><td>4</td><td>2026-11-30</td><td>B</td><td>U2001</td><td>FAIL</td><td>MS</td><td>0</td></tr><tr id="source-row-5"><td>5</td><td>2026-12-01</td><td>A</td><td class="flagged">U1003</td><td class="flagged">pass</td><td>RK</td><td>2</td></tr><tr id="source-row-6"><td>6</td><td>2026-12-01</td><td>B</td><td>U2002</td><td>PASS</td><td class="flagged">—</td><td>1</td></tr><tr id="source-row-7"><td>7</td><td>2026-12-01</td><td>B</td><td>U2003</td><td>PASS</td><td>MS</td><td>0</td></tr><tr id="source-row-8"><td>8</td><td class="flagged">01/12/2026</td><td>C</td><td>U3001</td><td>PASS</td><td>AN</td><td>1</td></tr><tr id="source-row-9"><td>9</td><td>2026-12-02</td><td>C</td><td>U3002</td><td class="flagged">FAIL␣</td><td>AN</td><td>1</td></tr><tr id="source-row-10"><td>10</td><td>2026-12-02</td><td>A</td><td class="flagged">U1003</td><td>PASS</td><td>RK</td><td>1</td></tr><tr id="source-row-11"><td>11</td><td>2026-12-03</td><td>C</td><td>U3003</td><td>PASS</td><td>AN</td><td>0</td></tr><tr id="source-row-12"><td>12</td><td>2026-12-03</td><td>B</td><td>U2004</td><td class="flagged">—</td><td>MS</td><td>1</td></tr><tr id="source-row-13"><td>13</td><td>2026-12-04</td><td>A</td><td>U1004</td><td>PASS</td><td>RK</td><td>0</td></tr><!-- SOURCE_END --></tbody></table></div></details>
+<p class="small muted">The browser filters the Python-generated report; it does not connect to your files or submit data. Native Excel/Google Sheets connections and your business rules are scoped separately.</p></div></section>
+<section id="pilot" class="section"><div class="wrap"><div class="section-heading"><p class="eyebrow">The first engagement</p><h2>One workflow. One agreed result.</h2><p class="section-intro">Start small enough to evaluate, and specific enough to use.</p></div><ol class="pilot-steps"><li><span class="step-number">1</span><h3>Show the manual task</h3><p>Tell us who does it, how often it repeats and where it gets stuck.</p></li><li><span class="step-number">2</span><h3>Agree the boundary</h3><p>One input format, one output and reference examples. We confirm scope, fee and delivery before work starts.</p></li><li><span class="step-number">3</span><h3>Check it together</h3><p>Compare against your existing report or reference workflow. Receive the source, documentation and a handover.</p></li></ol><p class="pilot-footnote">Bring an anonymised sample if you can. You do not need to put private business or research data into this website.</p><a class="button" href="#contact">Discuss a paid pilot</a></div></section>
+<section id="websites" class="section section-tint"><div class="wrap website-grid"><div><p class="eyebrow">Websites for service businesses</p><h2>Make it obvious what you do—and how to enquire.</h2><p class="lead">A small business site should guide a visitor from “Is this for me?” to a clear quote, booking or contact route.</p><p>A first website pilot can cover your offer, service area, proof you can verify and one working enquiry path. We agree the delivery method before connecting a form or booking service.</p><a class="button" href="#contact">Discuss a paid pilot</a></div><div class="deliverable-panel"><h3>Your first website could include</h3><ul class="check-list"><li>A clear service overview and primary action</li><li>Mobile layouts and keyboard navigation</li><li>Editable business details and content</li><li>Tested contact links or an agreed delivery backend</li><li>Page metadata and a sharing preview</li></ul><p class="small muted">This Kalinova site and the founder’s <a href="https://karthikab7.github.io/">research website</a> are public examples of the web work. No fictional clients or testimonials.</p></div></div></section>
+<section id="research" class="section"><div class="wrap"><div class="section-heading"><p class="eyebrow">Scientific R&amp;D collaboration</p><h2>From a research workflow to a tool others can use.</h2><p class="section-intro">For labs, universities and industry R&amp;D teams: data pipelines, data-quality checks, spectra or light-curve review tools, and funded prototypes with a defined validation plan.</p></div><article id="astronomy-toolkit" class="research-feature"><a href="astronomy.html"><img src="assets/astronomy/image-preview.png" width="1000" height="650" loading="lazy" alt="Actual Kalinova Astronomy Workbench preview using a synthetic FITS field and circle region"></a><div><span class="pill">Public software · v0.3.0</span><h3>Kalinova Astronomy Workbench</h3><p>Inspect a 2D FITS image in the browser, review pixel and supported sky coordinates, and export circle or box summaries with their provenance.</p><p class="small muted">A working browser viewer, not automated extraction or fitting. The local Python toolkit also includes CSV light-curve and optical-spectrum inspection.</p><div class="actions"><a class="button" href="astronomy.html">See the project &amp; pilot options</a><a href="https://karthikab7.github.io/kalinova-astronomy-toolkit/image.html">Try the browser example</a></div></div></article></div></section>
+<section id="founder" class="section section-tint"><div class="wrap about-grid"><div><p class="eyebrow">The team behind Kalinova</p><h2>Research habits.<br>Practical software.</h2><p><strong>K. Balasubramaniam — Founder &amp; Director.</strong> PhD in astrophysics, Jagiellonian University, Kraków (2021). His experience includes Python, X-ray telescope data pipelines, education operations and electronics testing.</p><p>That background informs the work: define the inputs, make assumptions visible, check the outputs and leave a workflow someone else can repeat.</p><p><strong>Gautham K — Co-director.</strong> MBBS student at Bangalore Medical College and Research Institute (BMCRI).</p><p class="small"><a href="https://karthikab7.github.io/">Founder’s research and publications</a> · <a href="https://www.linkedin.com/in/kab2421/">LinkedIn</a> · <a href="https://github.com/karthikab7">GitHub</a></p></div><aside class="company-panel"><h3>Kalinova Private Limited</h3><dl><dt>Based in</dt><dd>Bengaluru, Karnataka, India</dd><dt>Works with</dt><dd>Bengaluru and remote teams</dd><dt>Focus</dt><dd>Software development and scientific R&amp;D</dd><dt>Company identification number</dt><dd>U62011KA2026PTC229894</dd></dl><p class="small muted">A small team building scoped software engagements. No client outcomes or funding awards are claimed by the demos on this site.</p></aside></div></section>
+<section id="contact" class="section contact"><div class="wrap contact-grid"><div><p class="eyebrow">Start with the task, not a specification</p><h2>Discuss a paid pilot.</h2><p class="lead">Tell us what you do manually, what goes in and what you want out.</p><ol class="contact-prompts"><li><strong>The task:</strong> what your team repeats today</li><li><strong>The input:</strong> a spreadsheet, export, image or other format</li><li><strong>The result:</strong> the report, view, site or tool you need</li></ol></div><div class="contact-card"><h3>Talk to Karthik</h3><p>Send those three details in a LinkedIn message. Mention your team and whether you’d like a business pilot or a research collaboration.</p><a class="button" id="enquiry-link" href="https://www.linkedin.com/in/kab2421/">Discuss a paid pilot on LinkedIn</a><p class="small muted">Opens the founder’s LinkedIn profile. Sign in to send a message; this site does not submit an enquiry or collect your data.</p><p class="small"><a href="https://www.linkedin.com/company/kalinova-pvt-ltd/">Kalinova company page</a></p></div></div></section>
+</main><footer class="site-footer"><div class="wrap footer-grid"><a href="./"><img src="assets/kalinova-horizontal.svg" width="150" height="36" alt="Kalinova home"></a><p>Kalinova Private Limited · Bengaluru, India<br><span class="small">Software &amp; scientific R&amp;D</span></p><p><a href="#contact">Discuss a paid pilot</a><br><a href="astronomy.html">Astronomy project</a> · <a href="https://github.com/karthikab7/kalinova">Website source</a></p></div></footer>
+</body></html>

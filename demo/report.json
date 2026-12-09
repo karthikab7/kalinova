@@ -1,0 +1,264 @@
+{
+  "data_kind": "synthetic",
+  "policy": {
+    "pass_rate": "PASS / (PASS + FAIL), using completed records only; missing/invalid results excluded from this denominator.",
+    "duplicates": "All input records retained. Each duplicate-ID occurrence is flagged; no automatic deduplication. Metrics are record counts, not unique-unit yield.",
+    "validation": "Audit entries are row-level check events, including normalisation notices. One record may have more than one entry.",
+    "dates": "Exact YYYY-MM-DD and valid calendar date required; invalid dates are retained and flagged, not guessed.",
+    "scope": "Synthetic CSV-export demonstration only. Excel/Sheets connections and business-specific rules are pilot scope."
+  },
+  "records": [
+    {
+      "date": "2026-11-30",
+      "line": "A",
+      "unit_id": "U1001",
+      "result": "PASS",
+      "tester": "RK",
+      "row": 2,
+      "normalised_result": "PASS",
+      "issues": []
+    },
+    {
+      "date": "2026-11-30",
+      "line": "A",
+      "unit_id": "U1002",
+      "result": "PASS",
+      "tester": "RK",
+      "row": 3,
+      "normalised_result": "PASS",
+      "issues": []
+    },
+    {
+      "date": "2026-11-30",
+      "line": "B",
+      "unit_id": "U2001",
+      "result": "FAIL",
+      "tester": "MS",
+      "row": 4,
+      "normalised_result": "FAIL",
+      "issues": []
+    },
+    {
+      "date": "2026-12-01",
+      "line": "A",
+      "unit_id": "U1003",
+      "result": "pass",
+      "tester": "RK",
+      "row": 5,
+      "normalised_result": "PASS",
+      "issues": [
+        {
+          "row": 5,
+          "code": "result_normalised",
+          "message": "Result 'pass' normalised to PASS."
+        },
+        {
+          "row": 5,
+          "code": "duplicate_id",
+          "message": "Unit U1003 appears 2 times; this record is retained for review."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "line": "B",
+      "unit_id": "U2002",
+      "result": "PASS",
+      "tester": "",
+      "row": 6,
+      "normalised_result": "PASS",
+      "issues": [
+        {
+          "row": 6,
+          "code": "tester_missing",
+          "message": "Tester is missing."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "line": "B",
+      "unit_id": "U2003",
+      "result": "PASS",
+      "tester": "MS",
+      "row": 7,
+      "normalised_result": "PASS",
+      "issues": []
+    },
+    {
+      "date": "01/12/2026",
+      "line": "C",
+      "unit_id": "U3001",
+      "result": "PASS",
+      "tester": "AN",
+      "row": 8,
+      "normalised_result": "PASS",
+      "issues": [
+        {
+          "row": 8,
+          "code": "date_format",
+          "message": "Date is not a valid YYYY-MM-DD calendar date."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "line": "C",
+      "unit_id": "U3002",
+      "result": "FAIL ",
+      "tester": "AN",
+      "row": 9,
+      "normalised_result": "FAIL",
+      "issues": [
+        {
+          "row": 9,
+          "code": "result_normalised",
+          "message": "Result 'FAIL ' normalised to FAIL."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "line": "A",
+      "unit_id": "U1003",
+      "result": "PASS",
+      "tester": "RK",
+      "row": 10,
+      "normalised_result": "PASS",
+      "issues": [
+        {
+          "row": 10,
+          "code": "duplicate_id",
+          "message": "Unit U1003 appears 2 times; this record is retained for review."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "line": "C",
+      "unit_id": "U3003",
+      "result": "PASS",
+      "tester": "AN",
+      "row": 11,
+      "normalised_result": "PASS",
+      "issues": []
+    },
+    {
+      "date": "2026-12-03",
+      "line": "B",
+      "unit_id": "U2004",
+      "result": "",
+      "tester": "MS",
+      "row": 12,
+      "normalised_result": "UNRESOLVED",
+      "issues": [
+        {
+          "row": 12,
+          "code": "result_missing_invalid",
+          "message": "Result is missing or invalid; excluded from completed-record denominator."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "line": "A",
+      "unit_id": "U1004",
+      "result": "PASS",
+      "tester": "RK",
+      "row": 13,
+      "normalised_result": "PASS",
+      "issues": []
+    }
+  ],
+  "issues": [
+    {
+      "row": 5,
+      "code": "result_normalised",
+      "message": "Result 'pass' normalised to PASS."
+    },
+    {
+      "row": 5,
+      "code": "duplicate_id",
+      "message": "Unit U1003 appears 2 times; this record is retained for review."
+    },
+    {
+      "row": 6,
+      "code": "tester_missing",
+      "message": "Tester is missing."
+    },
+    {
+      "row": 8,
+      "code": "date_format",
+      "message": "Date is not a valid YYYY-MM-DD calendar date."
+    },
+    {
+      "row": 9,
+      "code": "result_normalised",
+      "message": "Result 'FAIL ' normalised to FAIL."
+    },
+    {
+      "row": 10,
+      "code": "duplicate_id",
+      "message": "Unit U1003 appears 2 times; this record is retained for review."
+    },
+    {
+      "row": 12,
+      "code": "result_missing_invalid",
+      "message": "Result is missing or invalid; excluded from completed-record denominator."
+    }
+  ],
+  "totals": {
+    "records": 12,
+    "unique_ids": 11,
+    "completed": 11,
+    "passed": 9,
+    "failed": 2,
+    "unresolved": 1,
+    "pass_rate": 81.81818181818181,
+    "audit_entries": 7,
+    "records_with_issues": 6
+  },
+  "by_line": [
+    {
+      "line": "A",
+      "records": 5,
+      "unique_ids": 4,
+      "completed": 5,
+      "passed": 5,
+      "failed": 0,
+      "unresolved": 0,
+      "pass_rate": 100.0,
+      "audit_entries": 3,
+      "records_with_issues": 2
+    },
+    {
+      "line": "B",
+      "records": 4,
+      "unique_ids": 4,
+      "completed": 3,
+      "passed": 2,
+      "failed": 1,
+      "unresolved": 1,
+      "pass_rate": 66.66666666666667,
+      "audit_entries": 2,
+      "records_with_issues": 2
+    },
+    {
+      "line": "C",
+      "records": 3,
+      "unique_ids": 3,
+      "completed": 3,
+      "passed": 2,
+      "failed": 1,
+      "unresolved": 0,
+      "pass_rate": 66.66666666666667,
+      "audit_entries": 2,
+      "records_with_issues": 2
+    }
+  ],
+  "source": {
+    "filename": "weekly_test_log.csv",
+    "sha256": "e87072d6b2b8136fe6bb67034432d980ab8fea74cdce6f55f69a4d61cf0b6e34",
+    "row_numbers": "CSV record number including header as row 1"
+  }
+}

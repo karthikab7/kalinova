@@ -1,13 +1,22 @@
-line,tested,pass,fail,pass_rate
-A,5,5,0,100%
-B,4,2,1,50%
-C,3,2,1,67%
+SYNTHETIC EXAMPLE — record-based report
+line,records,completed,pass,fail,missing_or_invalid,pass_rate_completed
+A,5,5,5,0,0,100.0%
+B,4,3,2,1,1,66.7%
+C,3,3,2,1,0,66.7%
 
-7 checks flagged:
- - row 5: result 'pass' normalised to PASS
- - row 5: unit U1003 appears 2 times
- - row 6: tester missing
- - row 8: date '01/12/2026' not in YYYY-MM-DD
- - row 9: result 'FAIL ' normalised to FAIL
- - row 10: unit U1003 appears 2 times
- - row 12: result missing or invalid
+Overall: 12 records; 11 unique IDs; 11 completed; 9 PASS; 2 FAIL; 1 missing/invalid; completed-record pass rate 81.8%.
+7 row-level audit entries across 6 records:
+ - row 5: Result 'pass' normalised to PASS.
+ - row 5: Unit U1003 appears 2 times; this record is retained for review.
+ - row 6: Tester is missing.
+ - row 8: Date is not a valid YYYY-MM-DD calendar date.
+ - row 9: Result 'FAIL ' normalised to FAIL.
+ - row 10: Unit U1003 appears 2 times; this record is retained for review.
+ - row 12: Result is missing or invalid; excluded from completed-record denominator.
+
+PASS / (PASS + FAIL), using completed records only; missing/invalid results excluded from this denominator.
+All input records retained. Each duplicate-ID occurrence is flagged; no automatic deduplication. Metrics are record counts, not unique-unit yield.
+Audit entries are row-level check events, including normalisation notices. One record may have more than one entry.
+Exact YYYY-MM-DD and valid calendar date required; invalid dates are retained and flagged, not guessed.
+Synthetic CSV-export demonstration only. Excel/Sheets connections and business-specific rules are pilot scope.
+Input SHA-256: e87072d6b2b8136fe6bb67034432d980ab8fea74cdce6f55f69a4d61cf0b6e34

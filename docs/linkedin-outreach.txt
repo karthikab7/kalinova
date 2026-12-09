@@ -1,0 +1,2 @@
+Hi [Name], I run Kalinova in Bengaluru. We build report automation and dashboards for teams repeating spreadsheet work. Our synthetic demo shows a checked report with source-row traceability: https://karthikab7.github.io/kalinova/#example
+Is there a weekly report your team still assembles manually? I’d be happy to scope a paid pilot around one input, one output and agreed checks.

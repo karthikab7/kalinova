@@ -1,0 +1,1 @@
+Earlier synthetic demo preserved for comparison. It used PASS/all input rows, which made line B 50% while one result was missing. The current report uses an explicitly labelled completed-record denominator. Duplicate rows were and remain retained pending review. Do not use this archived output as the current website report.
