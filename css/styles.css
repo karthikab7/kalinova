@@ -53,3 +53,6 @@ td.bad{background:var(--bad)}
 
 .pubs{padding-left:1.2rem;margin:.4rem 0 1rem}
 .pubs li{margin:.15rem 0}
+
+/* Released astronomy previews */
+.astronomy-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin:1.5rem 0}.astronomy-tool{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:1.25rem}.astronomy-tool h3{color:var(--indigo);margin:0 0 1rem}.astronomy-tool img{display:block;border:1px solid var(--line);border-radius:8px;margin-bottom:1rem}@media(max-width:760px){.astronomy-tools{grid-template-columns:1fr}}

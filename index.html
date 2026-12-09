@@ -25,6 +25,7 @@
       <ul class="nav-links">
         <li><a href="#pilot">Pilot</a></li>
         <li><a href="#example">Example</a></li>
+        <li><a href="#astronomy-toolkit">Astronomy</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#founder">Team</a></li>
         <li><a class="btn btn-sm" href="#contact">Contact</a></li>
@@ -105,6 +106,30 @@
           </figure>
         </div>
         <p class="muted small">Download the <a href="demo/weekly_test_log.csv">synthetic input</a>, the <a href="demo/make_report.py">script</a> (Python, standard library only) and its <a href="demo/summary_output.txt">output</a>.</p>
+      </div>
+    </section>
+
+    <section id="astronomy-toolkit" aria-labelledby="astronomy-toolkit-h">
+      <div class="wrap">
+        <p class="eyebrow">Research software · v0.2.0</p>
+        <h2 id="astronomy-toolkit-h">Astronomy tools your group can try locally</h2>
+        <p class="lead">Inspect an existing table, review rejected records, and preserve the exact samples behind a plot. Two working tools, with synthetic examples and documented methods.</p>
+        <div class="astronomy-tools">
+          <article class="astronomy-tool">
+            <h3>X-ray Light Curve Explorer</h3>
+            <img src="assets/astronomy/lightcurve-preview.png" alt="Synthetic light curve with uncertainty bars and an inclusive 2000 to 4000 second selection" width="1440" height="1650" loading="lazy">
+            <p>Validate time, rate and uncertainty columns, select an interval, and export its exact records with units, counts, input hash and a full validation audit.</p>
+          </article>
+          <article class="astronomy-tool">
+            <h3>Optical Spectrum Explorer</h3>
+            <img src="assets/astronomy/optical-preview.png" alt="Synthetic optical Gaussian spectrum with a declared continuum and a 5000 Angstrom centroid" width="1440" height="1650" loading="lazy">
+            <p>Inspect wavelength and flux samples, export a window, and review a constant-continuum emission-line centroid with explicit assumptions and reliability warnings.</p>
+          </article>
+        </div>
+        <p class="muted small">Screenshots are previews using synthetic data. The apps run in a local Python server; no hosted interactive demo is currently provided. No automated fitting or variability inference.</p>
+        <p><a class="btn" href="https://github.com/karthikab7/kalinova-astronomy-toolkit">Code, examples and two-minute walkthroughs</a> <a href="https://github.com/karthikab7/kalinova-astronomy-toolkit/blob/main/docs/methods.md">Formats and methods</a></p>
+        <p>Could your group use clearer input checks or reproducible plot selections? A first pilot can adapt one agreed table format and validate exports against your group's reference workflow.</p>
+        <p><a href="#contact">Discuss an astronomy software pilot</a></p>
       </div>
     </section>
 
