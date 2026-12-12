@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalinova MarketLab | Learn to read a market</title>
+<meta name="description" content="Learn Indian market foundations and practise reading candles and placing virtual trades in a fictional market.">
+<meta name="theme-color" content="#101e36">
+<link rel="canonical" href="https://karthikab7.github.io/kalinova/marketlab/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="marketlab.css">
+<script type="module" src="demo.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead"><div class="wrap bar"><a class="brand" href="../"><img src="icon.svg" width="34" height="34" alt=""><span>Kalinova <b>MarketLab</b></span></a><nav aria-label="Page"><a href="#replay">Replay</a><a href="#learn">Learn</a><a href="../">Kalinova home</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<p class="eyebrow">Learn. Analyse. Simulate. Review.</p>
+<h1>Read a market.<br>Practise a decision.</h1>
+<p class="lead">Explore India’s market foundations, then test what you understood one candle at a time. Start with virtual rupees and a fictional share.</p>
+<div class="actions"><a class="primary" href="#replay">Try paper trading</a><a class="subtle" href="#learn">Open Stage 1 materials</a></div>
+</div></section>
+<section id="replay" class="wrap section" aria-labelledby="replay-title">
+<div class="heading"><div><p class="eyebrow">Simulation mode</p><h2 id="replay-title">Paper trading replay</h2></div><span class="chip">Synthetic prices · daily bars</span></div>
+<p>Each step creates a new candle. Virtual market orders fill at the next open with an illustrative spread and fee. Choose a starting balance to reset the exercise.</p>
+<div class="workspace">
+<section class="panel" aria-labelledby="chart-title"><div class="chart-head"><div><h3 id="chart-title">Kaveri Textiles</h3><p>Fictional company · INR · MarketLab generator v1</p></div><div id="bar-number" class="chip">Session 0</div></div>
+<svg id="chart" viewBox="0 0 640 260" role="img" aria-labelledby="chart-label"><title id="chart-label">Synthetic daily candlestick chart</title></svg>
+<p class="ohlc" id="ohlc">Loading chart…</p>
+<label class="overlay"><input id="average" type="checkbox" checked> Show five-session moving average</label>
+</section>
+<section class="panel controls" aria-labelledby="orders-title">
+<h3 id="orders-title">Virtual order</h3>
+<form id="reset"><label for="capital">Starting balance</label><div class="inline"><select id="capital"><option value="10000">₹10,000</option><option value="25000">₹25,000</option><option value="50000" selected>₹50,000</option><option value="100000">₹1,00,000</option></select><button type="submit">Reset</button></div></form>
+<form id="order"><div class="inline balanced"><div><label for="side">Side</label><select id="side"><option value="buy">Buy</option><option value="sell">Sell</option></select></div><div><label for="quantity">Shares</label><input id="quantity" type="number" min="1" max="100000" step="1" value="10" required></div></div><button class="outline" type="submit" id="queue">Queue market order</button></form>
+<button type="button" id="advance" class="primary">Reveal next candle</button>
+<p role="status" id="status">Pick a side and quantity, or advance to watch the price.</p>
+<noscript><p>Enable JavaScript to use the replay. The learning downloads below are available without it.</p></noscript>
+</section>
+</div>
+<dl class="stats" aria-label="Virtual portfolio"><div><dt>Portfolio</dt><dd id="equity">—</dd></div><div><dt>Cash</dt><dd id="cash">—</dd></div><div><dt>Shares held</dt><dd id="shares">—</dd></div><div><dt>Buy-and-hold benchmark</dt><dd id="benchmark">—</dd></div></dl>
+<details class="assumptions"><summary>Fills, fees and benchmark assumptions</summary><p>At each new open, buys pay 5 basis points above the reference price and sells receive 5 basis points below it. A further 10 basis point fee applies to each filled trade. These are demo assumptions. The benchmark invests all initial cash in fractional shares at the opening chart’s last close and ignores fees. The exercise uses fictional session numbers in place of exchange dates.</p></details>
+</section>
+<section id="learn" class="section school" aria-labelledby="learn-title"><div class="wrap"><p class="eyebrow">Learning Academy · Stage 1</p><h2 id="learn-title">Indian market foundations</h2><p>Work through ten chapters on money, investing, markets, funds, orders, costs and risk. These materials were developed by Kalinova for financial education.</p>
+<div class="resources"><article class="panel"><h3>Illustrated learning guide</h3><p>Worked rupee examples, formulas, quizzes and explained answers.</p><a href="materials/Stage_1_Foundation_Guide.pdf">Open the PDF guide</a></article><article class="panel"><h3>Editable presentation</h3><p>Use the teaching notes and quick checks to walk through the material together.</p><a href="materials/Stage_1_Foundation_Slides.pptx" download>Download PowerPoint</a></article><article class="panel"><h3>Flashcards</h3><p>Practise the terms and calculations before trying another replay.</p><a href="materials/Stage_1_Flashcards.csv" download>Download flashcards CSV</a></article></div>
+<details class="assumptions"><summary>Try a quick question</summary><p>A candle opens at ₹106 and closes at ₹102. Its high is ₹109 and its low is ₹98. What is the size of the candle body?</p><details><summary>Show the answer</summary><p>₹4. The body spans the open and close. The full range including the wicks is ₹11.</p></details></details></div></section>
+</main>
+<footer class="wrap"><p>Kalinova Private Limited · Bengaluru, India</p><p>Financial education and virtual trading. The demo runs in your browser and has no family accounts, brokerage connections or live prices.</p></footer>
+</body>
+</html>

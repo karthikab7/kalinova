@@ -1,0 +1,42 @@
+﻿Front,Back,Chapter
+What is inflation?,"A general rise in prices over time, which reduces what each rupee buys.","Money, inflation and why we invest"
+What is the exact formula for real return?,(1 + nominal) ÷ (1 + inflation) − 1,"Money, inflation and why we invest"
+What is the key difference between saving and investing?,Saving prioritises safety and access. Investing accepts uncertainty for possible growth.,"Money, inflation and why we invest"
+What is purchasing power?,The quantity of goods and services a sum of money can buy.,"Money, inflation and why we invest"
+What is net worth?,Total assets minus total liabilities.,Your finances come before the market
+How is an emergency fund usually sized?,"As several months of expenses plus EMIs, commonly three to six, and more if income is irregular.",Your finances come before the market
+What should you do if monthly surplus is zero or negative?,Use education and simulation only. Do not invest or trade real money.,Your finances come before the market
+What does 3% a month on a credit card cost in a year?,"About 42.6% with monthly compounding, because 1.03^12 = 1.426.",Your finances come before the market
+What is compounding?,Earning returns on both the original amount and earlier returns.,Compounding and SIPs
+What is CAGR?,The constant yearly rate that links start and end values: (end ÷ start)^(1/years) − 1.,Compounding and SIPs
+What is the rule of 72?,Doubling time in years is roughly 72 ÷ the yearly percentage rate.,Compounding and SIPs
+Does a SIP guarantee profit?,No. It spreads purchases over time but the investment can still lose value.,Compounding and SIPs
+How is market capitalisation calculated?,Share price multiplied by shares outstanding.,Owning a piece of a company
+How does SEBI's mutual fund framework define large-cap?,"The first 100 entities by full market capitalisation in the applicable AMFI list. Mid-cap is 101 to 250, and small-cap is 251 onwards.",Owning a piece of a company
+What does a 1-for-1 bonus do to value?,Nothing by itself. Share count doubles and the price roughly halves.,Owning a piece of a company
+Who is paid last if a company is wound up?,"Equity shareholders, after lenders and other creditors.",Owning a piece of a company
+What is an offer for sale in an IPO?,Existing shareholders sell their shares. The money goes to them and not to the company.,How the Indian market is organised
+What are India's two depositories?,NSDL and CDSL.,How the Indian market is organised
+What does T+1 mean?,Settlement takes place on the next eligible settlement day after the trade date.,How the Indian market is organised
+What is SEBI?,"The Securities and Exchange Board of India, the securities market regulator.",How the Indian market is organised
+How many companies are in the NIFTY 50 and SENSEX?,50 and 30 respectively.,Indices and funds
+How are NIFTY 50 weights set?,By free-float market capitalisation.,Indices and funds
+What is the difference between an ETF and an index mutual fund?,An ETF trades on the exchange during the day. An index mutual fund is bought from the fund house at NAV.,Indices and funds
+What is tracking difference?,The gap between a fund's return and its index's return.,Indices and funds
+What is the bid-ask spread?,The gap between the lowest selling price and the highest buying price.,"Orders, liquidity and spreads"
+What is the main risk of a limit order?,The trade may never happen.,"Orders, liquidity and spreads"
+Why can a stop-loss lose more than planned?,Price can gap past the trigger or liquidity can vanish.,"Orders, liquidity and spreads"
+What is slippage?,The difference between the expected price and the actual average fill price.,"Orders, liquidity and spreads"
+What does OHLC stand for?,"Open, high, low and close.","Candlesticks, investing and trading"
+What is a candle's body?,The range between the open and close prices.,"Candlesticks, investing and trading"
+Can one candle show whether the high came before the low?,No. That needs shorter-interval data.,"Candlesticks, investing and trading"
+What is expected value per trade?,P(win) × average win − P(loss) × average loss − costs.,"Candlesticks, investing and trading"
+What does STT stand for?,Securities transaction tax.,Trading costs and taxes
+Which side pays stamp duty on a share trade?,The buyer.,Trading costs and taxes
+Is STT charged on delivery sales only?,No. For equity delivery it applies to both buying and selling.,Trading costs and taxes
+Why do small trades cost proportionally more?,Fixed charges such as the DP charge are spread over less value.,Trading costs and taxes
+What gain recovers a 50% loss?,"100%, because 1 ÷ 0.5 − 1 = 1.","Risk, psychology and fraud"
+What is the position size formula?,(capital × risk fraction) ÷ (entry − stop),"Risk, psychology and fraud"
+Name three signs of investment fraud.,"Guaranteed returns, pressure to act quickly, and requests to pay a personal account or share an OTP.","Risk, psychology and fraud"
+What is maximum drawdown?,The largest fall from a peak to a later low in portfolio value.,"Risk, psychology and fraud"
+Which helpline handles financial cyber fraud in India?,"1930, along with cybercrime.gov.in.","Risk, psychology and fraud"
